@@ -1,6 +1,6 @@
 # go-filesystem-check 2.0
 
-Read-only Linux storage diagnostics. Intended for Go 1.27; tested with Go 1.23.2. No third-party Go modules. Optional smartmontools and util-linux dmesg.
+Read-only Linux storage diagnostics. Optional smartmontools and util-linux dmesg.
 
 ```sh
 go build -o go-filesystem-check main.go
